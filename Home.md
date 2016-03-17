@@ -1,3 +1,3 @@
 Welcome to the MrGibbs wiki!
 
-[Common Issues]
+[Common Issues](common-issues)
